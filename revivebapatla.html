@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)https://agent-69d5ee3965eb5-%2Dbapatlaregionrevivalsociety.netlify.app/#about -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bapatla Regional Revival Society</title>
+  <meta name="description" content="Bapatla Regional Revival Society works to strengthen education, culture, environment, and livelihoods in Bapatla.">
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --brand: #0f766e;
+      --brand-strong: #115e59;
+      --accent: #f59e0b;
+      --line: #d9e2ec;
+      --shadow: 0 14px 34px rgba(15, 118, 110, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 8% 10%, rgba(245, 158, 11, 0.12), transparent 40%),
+        radial-gradient(circle at 90% 20%, rgba(15, 118, 110, 0.12), transparent 45%),
+        var(--bg);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1120px, 92vw);
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 72px 0 56px;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, #11455c, #0f766e 55%, #1f9d8f);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      color: #f8fafc;
+      overflow: hidden;
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1.4fr 1fr;
+      padding: 38px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      letter-spacing: 0.03em;
+    }
+
+    h1 {
+      margin: 16px 0 8px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+    }
+
+    .hero p {
+      max-width: 58ch;
+      margin: 0;
+      color: rgba(248, 250, 252, 0.94);
+    }
+
+    .hero-stats {
+      display: grid;
+      gap: 14px;
+      align-content: center;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 14px;
+      padding: 14px 16px;
+      backdrop-filter: blur(2px);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.3rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(246, 245, 241, 0.95);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(4px);
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      padding: 12px 8px;
+    }
+
+    nav a {
+      color: var(--brand-strong);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    section {
+      padding: 56px 0;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+      color: var(--brand-strong);
+    }
+
+    .intro {
+      color: var(--muted);
+      max-width: 68ch;
+      margin-bottom: 26px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #0b5660;
+    }
+
+    .card p,
+    .card li {
+      color: #334e68;
+    }
+
+    .vision {
+      border-left: 6px solid var(--accent);
+    }
+
+    .contact {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .membership-layout {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: start;
+    }
+
+    .membership-tiers {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      margin-top: 18px;
+    }
+
+    .tier h3 {
+      margin: 0 0 6px;
+      color: #0b5660;
+    }
+
+    .form-card form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      color: #243b53;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      border: 1px solid #bcccdc;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font: inherit;
+      color: #102a43;
+      background: #fff;
+    }
+
+    .field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 999px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 11px 18px;
+      cursor: pointer;
+      width: fit-content;
+    }
+
+    .contact a {
+      color: var(--brand-strong);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 28px 0 38px;
+      text-align: center;
+      color: #486581;
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+        padding: 28px;
+      }
+
+      .membership-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="https://agent-69d5ee3965eb5--bapatlaregionrevivalsociety.netlify.app/#about">About</a></li>
+      <li><a href="https://agent-69d5ee3965eb5--bapatlaregionrevivalsociety.netlify.app/#vision">Vision</a></li>
+      <li><a href="https://agent-69d5ee3965eb5--bapatlaregionrevivalsociety.netlify.app/#mission">Mission</a></li>
+      <li><a href="https://agent-69d5ee3965eb5--bapatlaregionrevivalsociety.netlify.app/#memberships">Memberships</a></li>
+      <li><a href="https://agent-69d5ee3965eb5--bapatlaregionrevivalsociety.netlify.app/#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-card">
+      <div>
+        <span class="badge">Community-Led Regional Growth</span>
+        <h1>Bapatla Regional Revival Society</h1>
+        <p>
+          Building a stronger Bapatla through education, culture, entrepreneurship, and sustainable development.
+          The society unites residents, professionals, and supporters to create long-term, measurable local impact.
+        </p>
+      </div>
+      <div class="hero-stats" aria-label="Key focus areas">
+        <div class="stat"><strong>Education</strong>Scholarships, mentorship, and skill initiatives.</div>
+        <div class="stat"><strong>Culture</strong>Heritage events and local arts support.</div>
+        <div class="stat"><strong>Livelihoods</strong>Entrepreneurship and employment opportunities.</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <h2>About The Society</h2>
+        <p class="intro">
+          The Bapatla Regional Revival Society serves as a platform for planning and executing development initiatives
+          that keep local needs at the center. The focus stays on practical programs that improve quality of life and
+          create opportunities for current and future generations.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3>What We Do</h3>
+            <p>Coordinate projects across education, environment, social welfare, and local enterprise growth.</p>
+          </article>
+          <article class="card">
+            <h3>How We Work</h3>
+            <p>Bring together volunteers, institutions, and experts to deliver transparent and community-owned progress.</p>
+          </article>
+          <article class="card">
+            <h3>Why It Matters</h3>
+            <p>Regional development is strongest when people closest to the community shape its direction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision">
+      <div class="container card vision">
+        <h2>Vision</h2>
+        <p>
+          To reimagine Bapatla as a resilient, future-ready region known for educational excellence, cultural strength,
+          inclusive prosperity, and environmental responsibility.
+        </p>
+      </div>
+    </section>
+
+    <section id="mission">
+      <div class="container">
+        <h2>Mission Priorities</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Education &amp; Skills</h3>
+            <ul>
+              <li>Student support programs and career guidance.</li>
+              <li>Training initiatives aligned with modern workforce needs.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Economic Development</h3>
+            <ul>
+              <li>Support local entrepreneurs and small businesses.</li>
+              <li>Enable sustainable employment pathways.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Culture &amp; Community</h3>
+            <ul>
+              <li>Preserve and celebrate regional identity.</li>
+              <li>Encourage civic participation and volunteerism.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="memberships">
+      <div class="container">
+        <h2>Memberships</h2>
+        <p class="intro">
+          Membership connects supporters directly to the society's programs. Members contribute ideas, volunteer effort,
+          and resources while receiving regular updates and participation opportunities.
+        </p>
+        <div class="membership-layout">
+          <article class="card">
+            <h3>Membership Options</h3>
+            <p>Choose the type that best matches your involvement and commitment.</p>
+            <div class="membership-tiers">
+              <div class="card tier">
+                <h3>Student</h3>
+                <p>For students who want to engage in learning and community service projects.</p>
+              </div>
+              <div class="card tier">
+                <h3>Individual</h3>
+                <p>For residents and professionals contributing time, mentorship, or local expertise.</p>
+              </div>
+              <div class="card tier">
+                <h3>NRI</h3>
+                <p>For non-resident Indians supporting Bapatla through mentorship, collaboration, and global networks.</p>
+              </div>
+              <div class="card tier">
+                <h3>Patron</h3>
+                <p>For supporters and organizations sponsoring high-impact development initiatives.</p>
+              </div>
+            </div>
+          </article>
+          <article class="card form-card">
+            <h3>Join As A Member</h3>
+            <form method="POST" name="membership-application">
+              <input type="hidden" name="form-name" value="membership-application">
+              <p style="display:none">
+                <label>Do not fill this field: <input name="bot-field"></label>
+              </p>
+              <div class="field">
+                <label for="member-name">Full Name</label>
+                <input id="member-name" type="text" name="full_name" required="">
+              </div>
+              <div class="field">
+                <label for="member-email">Email</label>
+                <input id="member-email" type="email" name="email" required="">
+              </div>
+              <div class="field">
+                <label for="member-phone">Phone</label>
+                <input id="member-phone" type="tel" name="phone">
+              </div>
+              <div class="field">
+                <label for="member-location">Location</label>
+                <input id="member-location" type="text" name="location">
+              </div>
+              <div class="field">
+                <label for="member-type">Membership Type</label>
+                <select id="member-type" name="membership_type" required="">
+                  <option value="">Select one</option>
+                  <option value="student">Student</option>
+                  <option value="individual">Individual</option>
+                  <option value="nri">NRI</option>
+                  <option value="patron">Patron</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="member-interest">Areas Of Interest</label>
+                <input id="member-interest" type="text" name="interest" placeholder="Education, culture, environment">
+              </div>
+              <div class="field">
+                <label for="member-message">Message</label>
+                <textarea id="member-message" name="message" placeholder="Share how you would like to contribute"></textarea>
+              </div>
+              <button class="btn" type="submit">Submit Membership Request</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact">
+          <article class="card">
+            <h3>Phone</h3>
+            <p><a href="tel:+919347498817">+91 93474 98817</a></p>
+          </article>
+          <article class="card">
+            <h3>Email</h3>
+            <p><a href="mailto:info@revivebapatla.org">info@revivebapatla.org</a></p>
+          </article>
+          <article class="card">
+            <h3>Address</h3>
+            <p>Sri Krishna Function Hall<br>Anjaneya Swamy Temple Road<br>Near TMB Bank<br>Bapatla, Andhra Pradesh 522101</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Bapatla Regional Revival Society. All rights reserved.</div>
+  </footer>
+
+
+</body></html>
